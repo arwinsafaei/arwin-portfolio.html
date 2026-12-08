@@ -3,7 +3,7 @@
 * {
     font-family: "Bitcount Grid Double", sans-serif;
     font-weight: 400;
-    transition: ease 0.3s;
+    transition: ease 0.4s;
 }
 
 body {
@@ -12,7 +12,7 @@ body {
 }
 
 a {
-    color: #a957bf;
+    color: #9b50af;
 }
 
 .card {
@@ -34,4 +34,31 @@ a {
     border: 4px dashed #6572c1;
     box-shadow: 0 6px #7685e349;
     transform: translateY(-6px);
+}
+
+.card-small {
+    background-color: #6c7aca;
+    color: #c1c1c1;
+    border: 4px dashed #6572c1;
+    border-radius: 18px;
+    margin: 8px;
+    padding-left: 12px;
+    padding-right: 12px;
+}
+
+.card-small:hover {
+    background-color: #7a86d1;
+    color: white;
+    border: 4px dashed #9facff;
+}
+
+.gallery {
+    columns: 3;
+    column-gap: 12px;
+    padding: 12px;
+}
+
+img {
+    width: 100%;
+    border-radius: 12px;
 }
